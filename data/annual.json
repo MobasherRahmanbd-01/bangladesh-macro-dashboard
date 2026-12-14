@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-13T14:32:44Z",
+ "updated_utc": "2026-12-14T15:42:46Z",
  "source": "World Bank WDI",
  "years": [
   2010,
@@ -20,22 +20,22 @@
   2025
  ],
  "growth": [
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null,
-  null
+  5.57,
+  6.46,
+  6.52,
+  6.01,
+  6.06,
+  6.55,
+  7.11,
+  6.59,
+  7.32,
+  7.88,
+  3.45,
+  6.94,
+  7.1,
+  5.78,
+  4.22,
+  3.49
  ],
  "gdp": [
   115.28,
