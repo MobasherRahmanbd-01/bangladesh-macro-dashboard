@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-19T06:15:45Z",
+ "updated_utc": "2026-12-20T06:32:36Z",
  "annual_through": 2025,
- "badge1": "CRISIS-SLOWDOWN + ELEVATED INFLATION + EXTERNAL SHOCK",
+ "badge1": "RECOVERY + INFLATION EASING + EXTERNAL SHOCK",
  "note": "Rule-based only. Geopolitics prose stays manual until Option 3 (LLM).",
  "watch": [
   "growth<4",
